@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+.env
+
+# Books: keep only the digitized text (claude/, review/, book.json).
+# Source scans, page images, OCR output and zoom crops stay local.
+books/*
+!books/digitized/
+books/digitized/*/*
+!books/digitized/*/book.json
+!books/digitized/*/claude/
+!books/digitized/*/review/
