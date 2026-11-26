@@ -1,0 +1,17 @@
+{
+  "id": "hn-grammar",
+  "title": "A New Arabic Grammar of the Written Language, by J. A. Haywood and H. M. Nahmad (2nd edition, Lund Humphries, 1965; 1979 reprint)",
+  "pdf": "../../John A. Haywood, H. M. Nahmad - A New Arabic Grammar of the Written Language-Lund Humphries Publishers (1965).pdf",
+  "layout": "spread",
+  "scale": 2,
+  "ocrLanguages": [
+    "ar-SA",
+    "en-US"
+  ],
+  "notes": "It is an English-language grammar of written Arabic. Arabic examples are printed with vowel signs. In chapters 1 to 13 each Arabic word is followed by a Latin transliteration such as baitun or al-bābu. Vocabulary lists are set in columns of Arabic, transliteration and English. Exercises are numbered sentences, either Arabic with Arabic-Indic numerals or English. Each image is one half of a scanned two-page spread, so a strip of the facing page may show at one edge: transcribe only the main page. In the transliteration, ʿayn is printed as a small Arabic letter ع inside the Latin word (as in wāsiعun): keep it as ع. Underlined letters in the transliteration (underlined sh, gh, kh, th or dh) are written with a combining macron below (U+0331) after each underlined letter, so an underlined sh becomes s̱ẖ.",
+  "pageNumbers": {
+    "pdfPage": 5,
+    "side": "R",
+    "number": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hn-key",
+  "title": "Key to A New Arabic Grammar of the Written Language, by J. A. Haywood and H. M. Nahmad (Lund Humphries, 1964)",
+  "pdf": "../../Key to A New Arabic Grammar of The Written Language.pdf",
+  "layout": "single",
+  "scale": 1.8,
+  "ocrLanguages": [
+    "ar-SA",
+    "en-US"
+  ],
+  "notes": "It gives model answers to the grammar's exercises, numbered as in the grammar: English translations of Arabic sentences, and Arabic translations of English sentences. Alternative translations appear in brackets. The scan is of a library copy, so stamps or handwriting may appear: record those only as <!-- note: … --> comments.",
+  "pageNumbers": {
+    "pdfPage": 9,
+    "side": "",
+    "number": 1
+  }
+}
